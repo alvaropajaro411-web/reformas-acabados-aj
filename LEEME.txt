@@ -1,0 +1,26 @@
+REFORMAS&ACABADOS A.J - SITIO WEB INICIAL
+
+ARCHIVOS
+- index.html: página principal.
+- imagenes/: imágenes de ejemplo que puedes reemplazar.
+
+CÓMO VER LA PÁGINA EN TU COMPUTADOR
+1. Extrae el archivo ZIP en una carpeta.
+2. Abre la carpeta.
+3. Haz doble clic en index.html. Se abrirá en tu navegador.
+
+CÓMO AGREGAR TUS FOTOGRAFÍAS
+1. Abre la carpeta imagenes.
+2. Prepara tus fotos en formato JPG o PNG.
+3. Para la primera foto, reemplaza el archivo proyecto-1.svg por tu foto y nómbrala proyecto-1.jpg.
+4. Abre index.html con el Bloc de notas y cambia:
+   imagenes/proyecto-1.svg por imagenes/proyecto-1.jpg
+5. Repite con proyecto-2 y proyecto-3.
+También puedes enviarme tus fotos y te ayudo a organizarlas.
+
+DATOS YA CONFIGURADOS
+WhatsApp/teléfono: 350 358 8835
+Correo: alvaropajaro411@gmail.com
+
+PUBLICAR GRATIS
+La página todavía está en tu computador; para que otras personas puedan verla en internet hay que publicarla en un servicio de alojamiento gratuito. Podemos hacerlo paso a paso con GitHub Pages. No compartas contraseñas conmigo; tú harás el inicio de sesión.

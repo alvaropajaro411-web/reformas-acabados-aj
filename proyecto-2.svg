@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#171717"/><stop offset="1" stop-color="#555"/></linearGradient></defs>
+<rect width="1200" height="700" fill="url(#g)"/><path d="M0 570L400 280 720 490 980 220 1200 390V700H0Z" fill="#d9a526" opacity=".18"/>
+<text x="600" y="320" fill="#e3b43d" font-family="Arial" font-size="64" font-weight="bold" text-anchor="middle">FOTOGRAFÍA 2</text>
+<text x="600" y="390" fill="#fff" font-family="Arial" font-size="30" text-anchor="middle">Reemplaza este ejemplo por tu trabajo</text>
+<text x="600" y="630" fill="#ddd" font-family="Arial" font-size="22" text-anchor="middle">Reformas&amp;Acabados A.J</text></svg>
