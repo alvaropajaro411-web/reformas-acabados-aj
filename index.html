@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Reformas&Acabados A.J. Construcción, remodelaciones y acabados. Contáctanos por WhatsApp.">
+  <title>Reformas&Acabados A.J | Construimos tus ideas</title>
+  <style>
+    :root{--black:#171717;--gold:#d9a526;--cream:#f7f5ef;--white:#fff;--muted:#666}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--black);line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{background:#111;color:#fff;position:sticky;top:0;z-index:10;border-bottom:2px solid var(--gold)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.3px}
+    .mark{width:45px;height:45px;border:2px solid var(--gold);color:var(--gold);display:grid;place-items:center;font-size:18px;font-weight:900;transform:rotate(45deg)}
+    .mark span{transform:rotate(-45deg)}.brand small{display:block;color:#d7d7d7;font-size:10px;letter-spacing:1.4px}
+    nav{display:flex;gap:22px;font-size:14px}nav a:hover{color:var(--gold)}
+    .hero{background:linear-gradient(110deg,rgba(12,12,12,.94),rgba(12,12,12,.72)),url('imagenes/portada.svg') center/cover;color:#fff;padding:105px 0 100px}
+    .eyebrow{color:var(--gold);font-weight:bold;letter-spacing:2px;text-transform:uppercase;font-size:13px}
+    h1{font-size:clamp(36px,6vw,64px);line-height:1.05;max-width:760px;margin:15px 0}
+    .hero p{max-width:610px;color:#e5e5e5;font-size:18px}
+    .btn{display:inline-block;background:var(--gold);color:#171717;padding:13px 22px;border-radius:4px;font-weight:bold;margin-top:14px}
+    .btn:hover{background:#efc24d}.btn.outline{background:transparent;color:#fff;border:1px solid var(--gold);margin-left:8px}
+    section{padding:75px 0}.section-title{text-align:center;margin:0 auto 38px;max-width:700px}
+    .section-title h2{font-size:clamp(28px,4vw,40px);margin:0 0 8px}.section-title p{color:var(--muted);margin:0}
+    .gold-line{width:65px;height:4px;background:var(--gold);margin:14px auto}
+    .about{background:var(--cream)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+    .about-art{min-height:300px;background:linear-gradient(135deg,#222,#555);border:8px solid #fff;box-shadow:0 10px 30px #0002;display:grid;place-items:center;color:var(--gold);font-size:72px;font-weight:900}
+    .about h2{font-size:36px;line-height:1.15}.about p{color:#555}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .service{padding:25px;background:#fff;border:1px solid #eee;border-top:4px solid var(--gold);box-shadow:0 6px 20px #00000008}
+    .service .ico{font-size:30px}.service h3{margin:8px 0}.service p{margin:0;color:var(--muted);font-size:14px}
+    .gallery{background:var(--cream)}.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .project{background:#fff;box-shadow:0 5px 18px #0000000c;overflow:hidden}
+    .project img{width:100%;height:220px;object-fit:cover;display:block}.project div{padding:15px}.project h3{margin:0 0 4px}.project p{margin:0;color:var(--muted);font-size:13px}
+    .note{text-align:center;color:var(--muted);font-size:13px;margin-top:22px}
+    .contact{background:#171717;color:#fff}.contact .section-title p{color:#ccc}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:850px;margin:auto}
+    .contact-card{border:1px solid #444;padding:22px;border-radius:5px}.contact-card strong{display:block;color:var(--gold);margin-bottom:5px}
+    .contact-card a{overflow-wrap:anywhere}.contact-card a:hover{color:var(--gold)}
+    footer{background:#0c0c0c;color:#aaa;text-align:center;padding:20px;font-size:13px}
+    .wa{position:fixed;right:20px;bottom:20px;background:#20bd5a;color:#fff;padding:13px 18px;border-radius:40px;font-weight:bold;box-shadow:0 5px 18px #0003;z-index:20}
+    @media(max-width:760px){.nav{align-items:flex-start;flex-direction:column}nav{flex-wrap:wrap;gap:12px;font-size:13px}.hero{padding:75px 0}.about-grid,.contact-grid{grid-template-columns:1fr}.services,.projects{grid-template-columns:1fr 1fr}.about-art{min-height:210px}}
+    @media(max-width:480px){.services,.projects{grid-template-columns:1fr}.btn.outline{margin-left:0}.hero p{font-size:16px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#inicio"><div class="mark"><span>A.J</span></div><div>REFORMAS&ACABADOS<small>CONSTRUIMOS TUS IDEAS</small></div></a>
+    <nav><a href="#inicio">Inicio</a><a href="#nosotros">Nosotros</a><a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a></nav>
+  </div>
+</header>
+<main>
+  <section class="hero" id="inicio">
+    <div class="wrap">
+      <div class="eyebrow">Construcción · Remodelaciones · Acabados</div>
+      <h1>Construimos tus ideas, renovamos tus espacios.</h1>
+      <p>En Reformas&Acabados A.J trabajamos para transformar y mejorar tus espacios con compromiso, dedicación y atención a los detalles.</p>
+      <a class="btn" href="https://wa.me/573503588835" target="_blank" rel="noopener">Cotiza por WhatsApp</a>
+      <a class="btn outline" href="#proyectos">Ver trabajos</a>
+    </div>
+  </section>
+  <section class="about" id="nosotros">
+    <div class="wrap about-grid">
+      <div class="about-art">A.J</div>
+      <div><div class="eyebrow">Quiénes somos</div><h2>Calidad y compromiso en cada proyecto.</h2>
+      <p>Somos Reformas&Acabados A.J, una empresa enfocada en construcción, remodelaciones y acabados. Nuestro objetivo es ayudarte a hacer realidad tus ideas y darle nueva vida a tus espacios.</p>
+      <p>Cuéntanos qué necesitas y conversemos sobre tu proyecto.</p></div>
+    </div>
+  </section>
+  <section id="servicios">
+    <div class="wrap"><div class="section-title"><div class="eyebrow">Lo que hacemos</div><h2>Nuestros servicios</h2><div class="gold-line"></div><p>Soluciones para mejorar, renovar y construir tus espacios.</p></div>
+      <div class="services">
+        <article class="service"><div class="ico">🏗️</div><h3>Construcción</h3><p>Apoyo en proyectos de obra y construcción de espacios.</p></article>
+        <article class="service"><div class="ico">🏠</div><h3>Remodelaciones</h3><p>Renovación y adecuación de espacios para darles una nueva apariencia.</p></article>
+        <article class="service"><div class="ico">🧱</div><h3>Acabados</h3><p>Detalles y terminaciones para lograr espacios cuidados y funcionales.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="gallery" id="proyectos">
+    <div class="wrap"><div class="section-title"><div class="eyebrow">Nuestro trabajo</div><h2>Galería de proyectos</h2><div class="gold-line"></div><p>Estos espacios están listos para mostrar tus propios trabajos.</p></div>
+      <div class="projects">
+        <article class="project"><img src="imagenes/proyecto-1.svg" alt="Espacio para fotografía del proyecto 1"><div><h3>Proyecto 1</h3><p>Reemplaza esta imagen por una fotografía de tu trabajo.</p></div></article>
+        <article class="project"><img src="imagenes/proyecto-2.svg" alt="Espacio para fotografía del proyecto 2"><div><h3>Proyecto 2</h3><p>Agrega aquí una remodelación o acabado realizado.</p></div></article>
+        <article class="project"><img src="imagenes/proyecto-3.svg" alt="Espacio para fotografía del proyecto 3"><div><h3>Proyecto 3</h3><p>Muestra el antes y después de tus proyectos.</p></div></article>
+      </div>
+      <p class="note">Para publicar tus trabajos, cambia las imágenes de ejemplo por tus propias fotografías.</p>
+    </div>
+  </section>
+  <section class="contact" id="contacto">
+    <div class="wrap"><div class="section-title"><div class="eyebrow">Hablemos de tu proyecto</div><h2>Contáctanos</h2><div class="gold-line"></div><p>Estamos listos para escuchar tus ideas.</p></div>
+      <div class="contact-grid">
+        <div class="contact-card"><strong>WhatsApp / Teléfono</strong><a href="https://wa.me/573503588835" target="_blank" rel="noopener">350 358 8835</a></div>
+        <div class="contact-card"><strong>Correo electrónico</strong><a href="mailto:alvaropajaro411@gmail.com">alvaropajaro411@gmail.com</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>© <span id="year">2026</span> Reformas&Acabados A.J · Construimos tus ideas, renovamos tus espacios.</footer>
+<a class="wa" href="https://wa.me/573503588835" target="_blank" rel="noopener">WhatsApp</a>
+</body>
+</html>
